@@ -1,0 +1,19 @@
+{
+  "class_names": [
+    "Chainsaw",
+    "Gunshot",
+    "Environment"
+  ],
+  "sample_rate": 12000,
+  "duration_seconds": 3,
+  "num_samples": 36000,
+  "n_mels": 64,
+  "n_fft": 512,
+  "hop_length": 256,
+  "model_architecture": "AudioCNN_v1",
+  "class_mapping": {
+    "0": "Chainsaw",
+    "1": "Gunshot",
+    "2": "Environment"
+  }
+}
